@@ -152,7 +152,7 @@ export const projectsData = [
     description: "Comprehensive event ticket booking platform with seat selection, payment integration, QR code generation, and real-time booking management.",
     image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1200&auto=format&fit=crop",
     gradient: "from-rose-600/30 to-pink-900/40",
-    tags: ["React", "Tailwind CSS", "Framer Motion", "Supabase", "Google Stitch", "PostgreSQL", "Docker"],
+    tags: ["React", "Tailwind CSS", "Framer Motion", "Google Stitch", "PostgreSQL", "Docker"],
     github: "https://github.com/KumarSonu01/Event-Ticket-Booking-System",
     link: "https://kumarsonu01.github.io/Event-Ticket-Booking-System/",
     metrics: "100/100 Lighthouse performance"
